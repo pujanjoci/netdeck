@@ -1,0 +1,24 @@
+# Dependencies
+/node_modules
+/.pnp
+.pnp.*
+
+# Next.js build output
+/.next/
+/out/
+
+# Environment & credentials (NEVER commit)
+.env
+.env.local
+.env*.local
+
+# Router config backups and local telemetry
+/backups/
+/data/
+
+# Logs & OS files
+npm-debug.log*
+*.log
+.DS_Store
+Thumbs.db
+tsconfig.tsbuildinfo
